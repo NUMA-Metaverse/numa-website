@@ -1,0 +1,56 @@
+# VRSC2026 登壇者画像一覧
+
+全国学生VRサークル活動報告大会2026（2026-10-10 DAY1 / 10-11 DAY2）の公式 YouTube アーカイブから、全登壇者の登壇中フレームを 1280×720 で抽出したもの。全34件。
+
+- DAY1 アーカイブ（Resonite、NUMA チャンネル）: https://www.youtube.com/watch?v=Oaqvx7YCu0c
+- DAY2 アーカイブ（VRChat、UT-virtual チャンネル）: https://www.youtube.com/watch?v=nz3gcGCO-Fg
+- 時刻はアーカイブ内の位置（h:mm:ss）。各行のリンクは該当時刻へのジャンプ。
+
+## DAY1（15件）
+
+| ファイル | 区分 | 団体／作品 | 登壇者 | 時刻 |
+|---|---|---|---|---|
+| day1-00-opening-mc.jpg | 開会式 | — | まるまさ（司会） | [0:16:40](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=1000s) |
+| day1-01-keynote-orange.jpg | 基調講演 | ピピピ技研 | オレンジ | [0:29:38](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=1778s) |
+| day1-02-apxl-tokurin.jpg | 団体発表 | A-PxL | トクリン | [0:44:10](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=2650s) |
+| day1-03-kait-takorabo.jpg | 団体発表 | KAIT VR | たこらぼ | [1:00:52](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=3652s) |
+| day1-04-utvirtual-tsubame.jpg | 団体発表 | UT-virtual | ツバメ | [1:12:31](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=4351s) |
+| day1-05-svrc-towa.jpg | 団体発表 | SVRC（慶應義塾大学） | towa | [1:27:51](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=5271s) |
+| day1-06-kuma-sanbon.jpg | 団体発表 | KuMA | sanbon | [1:55:38](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=6938s) |
+| day1-07-hokkaido-raitsumugu.jpg | 団体発表 | 北海道大学メタバース研究会 | らい つむぐ | [2:09:12](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=7752s) |
+| day1-08-jvsl-naparan.jpg | 団体発表 | JVSL／日本仮想学生連盟 | なぱらん | [2:22:27](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=8547s) |
+| day1-09-xr-team04.jpg | XRプレゼン | ハートキャッチゆびから | team04 | [3:22:28](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12148s) |
+| day1-10-xr-sano.jpg | XRプレゼン | 融合3次元画像を利用した遠隔手術指導（Telementoring）のシステム構築 | 佐野隼乙 | [3:24:50](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12290s) |
+| day1-11-xr-taisei.jpg | XRプレゼン | VRでの疑似摂食行為が食欲抑制に与える影響 | たいせい | [3:28:30](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12510s) |
+| day1-12-xr-beginnershero.jpg | XRプレゼン | Haptics powered armor | Beginners Hero | [3:30:28](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12628s) |
+| day1-13-xr-tsukiusagi.jpg | XRプレゼン | the Last Light on Luna | 月うさぎ | [3:32:21](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12741s) |
+| day1-14-xr-gg13.jpg | XRプレゼン | Storytelling from Objects | gg13 | [3:35:01](https://www.youtube.com/watch?v=Oaqvx7YCu0c&t=12901s) |
+
+## DAY2（19件）
+
+| ファイル | 区分 | 団体／作品 | 登壇者 | 時刻 |
+|---|---|---|---|---|
+| day2-00-opening-tsubame.jpg | 開会式 | — | ツバメ（司会、UT-virtual） | [0:10:57](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=657s) |
+| day2-01-keynote-katsuoka.jpg | 基調講演 | 東京大学VRセンター長 | 葛岡英明 | [0:22:16](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=1336s) |
+| day2-02-keynote-amemiya.jpg | 基調講演 | 東京大学 情報理工学系研究科 教授 | 雨宮智浩 | [0:36:13](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=2173s) |
+| day2-03-kuvirtual-candy.jpg | 団体発表 | KU-virtual（京都大学） | Candy | [0:59:44](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=3584s) |
+| day2-04-waseda-sukarofu.jpg | 団体発表 | 早稲田大学VTuber研究会XR部 | すかろふ | [1:11:51](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=4311s) |
+| day2-05-kogakuin-amayuki-sounyan.jpg | 団体発表 | 工学院大学VRプロジェクト | あまゆき、そうにゃん | [1:25:07](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=5107s) |
+| day2-06-miyasaka-reopado.jpg | 団体発表 | みやさかうどん（慶應義塾大学） | れおぱぁど | [1:40:14](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=6014s) |
+| day2-07-yamato-toba.jpg | 団体発表 | 大和大学VRチーム | とば | [2:09:00](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=7740s) |
+| day2-08-nudigital-yurarara.jpg | 団体発表 | nu_digital（日本大学） | yurarara | [2:21:16](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=8476s) |
+| day2-09-neptunity-neo.jpg | 団体発表 | Neptunity（共愛学園前橋国際大学） | Neo | [2:32:23](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=9143s) |
+| day2-10-xr-yugen.jpg | XRプレゼン | GravityRoom（仮） | ゆーげん | [3:18:03](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=11883s) |
+| day2-11-xr-manyukai.jpg | XRプレゼン | LocalMetaverse | VRChat漫遊会 | [3:20:13](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12013s) |
+| day2-12-xr-miyasaka.jpg | XRプレゼン | Entrust(X) | みやさかうどん | [3:22:12](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12132s) |
+| day2-13-xr-bodyverse.jpg | XRプレゼン | メタボールボディを用いた腹部変形感覚の提示 | ボディバースを喜ばせる会 | [3:24:07](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12247s) |
+| day2-14-xr-hiroya.jpg | XRプレゼン | ビームピストルVR | Hiroya | [3:26:08](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12368s) |
+| day2-15-xr-noguchi.jpg | XRプレゼン | 机の上の冒険 | 野口大樹 | [3:28:10](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12490s) |
+| day2-16-xr-hoshi.jpg | XRプレゼン | 星を紡ぐもの | 絶対性理論 | [3:30:27](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12627s) |
+| day2-17-xr-nohberg.jpg | XRプレゼン | 脳髄は物を考えるところに非ず | Noh Berg Collective | [3:32:28](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=12748s) |
+| day2-18-closing-tsubame.jpg | 閉会式 | UT-virtual | ツバメ | [3:40:45](https://www.youtube.com/watch?v=nz3gcGCO-Fg&t=13245s) |
+
+## 備考
+
+- 団体発表・XRプレゼンは両日とも固定のワイドカメラ映像であり、登壇者はステージ上のアバターとして写っている。基調講演2件（DAY2）は事前収録の講演映像であり、葛岡英明はタイトルカード（氏名・肩書と顔写真を含む）を採用した。
+- DAY2 開会式の司会者は、運営リポジトリ `malken21/VRSC-2026` の運営ハンドブック 5.21（Day2 司会進行台本：「司会: ツバメ」、開会の台詞「司会進行を務めます、ツバメです」）と 5.17（運営体制と担当：ツバメは Day2 司会で確定）により特定した。
