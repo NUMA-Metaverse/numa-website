@@ -21,3 +21,4 @@
 - **早稲田大学VTuber研究会XR部**: `waseda-vtuber`
 - **工学院大学VRプロジェクト**: `kogakuin-vr`
 - **Meridian**: `Meridian`
+- **所沢コンピュータ勉強会418**: `tokorozawait`

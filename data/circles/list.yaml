@@ -177,3 +177,13 @@
     - label: "公式Xアカウント"
       url: "https://x.com/meiji_meridian"
 
+- id: "tokorozawait"
+  name: "所沢コンピュータ勉強会418"
+  university: "早稲田大学"
+  links:
+    - label: "公式Xアカウント"
+      url: "https://x.com/wsd_418"
+    - label: "公式Instagram"
+      url: "https://www.instagram.com/wsd_418/?hl=ja"
+
+
