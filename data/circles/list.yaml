@@ -186,4 +186,9 @@
     - label: "公式Instagram"
       url: "https://www.instagram.com/wsd_418/?hl=ja"
 
-
+- id: "robomeka"
+  name: "ロボメカ工房VR部隊"
+  university: "電気通信大学"
+  links:
+    - label: "公式Xアカウント"
+      url: "https://x.com/rmf_VR"
