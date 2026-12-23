@@ -22,3 +22,4 @@
 - **工学院大学VRプロジェクト**: `kogakuin-vr`
 - **Meridian**: `Meridian`
 - **所沢コンピュータ勉強会418**: `tokorozawait`
+- **ロボメカ工房VR部隊**: `robomeka`
